@@ -1,0 +1,22 @@
+[package]
+name = "tui"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+path = "src/tui.rs"
+
+
+[dependencies]
+common        = { workspace = true }
+
+tracing     = { workspace = true }
+thiserror   = { workspace = true }
+ratatui     = { workspace = true }
+futures     = { workspace = true }
+tokio-util  = { workspace = true }
+uuid        = { workspace = true }
+tokio       = { workspace = true }
+crossterm   = { workspace = true }
+chrono      = { workspace = true }
+

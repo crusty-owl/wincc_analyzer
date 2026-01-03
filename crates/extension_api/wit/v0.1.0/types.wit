@@ -1,0 +1,25 @@
+
+interface types {
+
+    variant cell {
+        none,
+        text(string),
+        trend(u32),
+        number(f64),
+        date(s32),
+        duration(s32),
+        timestamps(s64),
+    }
+    
+    variant run-error{
+        could-not-fetch-data,
+        no-matching-trend-data,
+    }
+
+    record extension-result {
+        column-labels: list<string>,
+        row-labels: list<string>,
+        data: list<list<cell>>,
+    }
+
+}

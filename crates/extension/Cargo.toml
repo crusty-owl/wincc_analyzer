@@ -1,0 +1,20 @@
+[package]
+name = "extension"
+version = "0.1.0"
+edition = "2021"
+
+
+[lib]
+path = "src/extension.rs"
+
+[dependencies]
+common = { workspace = true }
+
+tracing = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+wasmtime = { workspace = true }
+wasmtime-wasi = { workspace = true }
+uuid = { workspace = true }
+toml = { workspace = true }
+serde = { workspace = true }

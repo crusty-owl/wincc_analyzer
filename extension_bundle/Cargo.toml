@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "demo",
+    # Add other extensions here as you create them: "utils", "network", etc.
+]

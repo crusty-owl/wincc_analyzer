@@ -1,0 +1,14 @@
+package wincc-analyzer:extension@0.1.0;
+
+world extension {
+    import queries;
+
+    use queries.{ query-error, time-modifier, float-modifier };
+    use types.{ cell, extension-result, run-error };
+
+
+    /// Called every time the extension is run.
+    export init-extension: func();
+    export run: func() -> result<extension-result, run-error>;
+
+}

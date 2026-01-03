@@ -1,0 +1,31 @@
+interface queries {
+
+    variant query-error {
+        invalid-argument,
+        data-not-found,
+        send-error,
+    }
+
+    variant float-modifier {
+        setpoint,
+        threshold,
+        positive-tolerance,
+        negative-tolerance,
+        tolerance,
+    }
+
+    variant time-modifier {
+        start,
+        stop,
+    }
+
+    // Database queries
+    get-trend-db: func(name: string) -> result<u32, query-error>;
+
+    // UI queries
+    get-trend-ui: func() -> result<u32, query-error>;
+    get-date-ui: func() -> result<s32, query-error>;
+    get-float-ui: func(modifier: float-modifier) -> result<f64, query-error>;
+    get-time-ui: func(modifier: time-modifier) -> result<s64, query-error>;
+
+}

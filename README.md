@@ -1,2 +1,2 @@
-# wincc_analyzer
-A terminal based trend analyzer for WinCC exports.
+# WinCC Analyzer
+A terminal-based trend analyzer for WinCC exports.

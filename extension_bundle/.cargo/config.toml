@@ -1,0 +1,7 @@
+# 1. Force all builds in this folder to be WASM
+[build]
+target = "wasm32-wasip2"
+
+# 2. Force the output to a specific "bundled" folder
+#    Note: Paths are relative to the root of this sub-workspace
+target-dir = "target/bundled_wasm"

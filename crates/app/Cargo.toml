@@ -1,0 +1,18 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common      = { workspace = true }
+dispatcher  = { workspace = true }
+tui         = { workspace = true }
+extension   = { workspace = true }
+database    = { workspace = true }
+parser      = { workspace = true }
+
+tokio       = { workspace = true }
+uuid        = { workspace = true }
+thiserror   = { workspace = true }
+tracing     = { workspace = true }
+tracing-subscriber = { workspace = true }
